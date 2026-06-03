@@ -242,7 +242,9 @@ if (activeLayers.includes("restaurants")) restaurantsLayer.addTo(map);
 if (activeLayers.includes("pubs")) pubsLayer.addTo(map);
 if (activeLayers.includes("transport")) transportLayer.addTo(map);
 if (activeLayers.includes("sightseeing")) sightseeingLayer.addTo(map);
-if (activeLayers.includes("venue")) venueLayer.addTo(map);
+if (activeLayers.includes("venues")) venueLayer.addTo(map);
+if (activeLayers.includes("fieldtrips")) fieldTripsLayer.addTo(map);
+if (activeLayers.includes("guidedtours")) guidedToursLayer.addTo(map);
 if (activeLayers.includes("cafes")) cafesLayer.addTo(map);
 
 // Layer control
